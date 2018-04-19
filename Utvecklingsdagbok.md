@@ -1,1 +1,15 @@
-Welcome to the webbserver-slutprojekt wiki!
+## Frågor:
+* ### 1. Vad gick bra?
+* ### 2. Vad gick mindre bra?
+* ### 3. Vad kan du göra bättre nästa gång?
+
+## 22-mar-18:
+1. Allting är fixat för att jag skall kunna börja projektet
+2. Jag har mycket att göra 👎 
+3. Jobba bättre och visualisera vad jag vill ha ut av projektet innan jag börjar
+
+## 27-mar-18:
+1. Löste problem med mina scripts för API:n, detta var jobbigt då dem var skrivna i python, och jag var tvungen att komma runt att jag skrev i två olika språk.
+2. Det tog lång tid och jag var tvungen att hitta flera olika lösningar
+3. Inte bli irriterad och gå ifrån datorn.
+
