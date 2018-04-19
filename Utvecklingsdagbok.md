@@ -13,3 +13,8 @@
 2. Det tog lång tid och jag var tvungen att hitta flera olika lösningar
 3. Inte bli irriterad och gå ifrån datorn.
 
+## 19-apr-18:
+1. Gjorde det snyggt och fin fint på ett bra sätt.
+2. Jag gjorde inte så mycket av värde
+3. Jobba mer på funktioner och mindre på utseende. PRIORITERA
+
