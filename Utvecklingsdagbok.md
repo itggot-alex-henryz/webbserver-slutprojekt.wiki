@@ -13,8 +13,14 @@
 2. Det tog lång tid och jag var tvungen att hitta flera olika lösningar
 3. Inte bli irriterad och gå ifrån datorn.
 
-## 19-apr-18:
+## 12-apr-18:
 1. Gjorde det snyggt och fin fint på ett bra sätt.
 2. Jag gjorde inte så mycket av värde
 3. Jobba mer på funktioner och mindre på utseende. PRIORITERA
+
+## 19-apr-18:
+1. Lade till bcrypt med login
+2. Tog ett tag att förstå hur det fungerade, spenderade mestadels av lektionen för att förstå detta.
+3. Ta hjälp av lärare mer, dock är det bra att jag kan lösa problem själv.
+
 
