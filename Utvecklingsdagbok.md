@@ -23,4 +23,18 @@
 2. Tog ett tag att förstå hur det fungerade, spenderade mestadels av lektionen för att förstå detta.
 3. Ta hjälp av lärare mer, dock är det bra att jag kan lösa problem själv.
 
+## 26-apr-18:
+1. Fixat en massa med databaser och favoriseringssystemet. Även gjort det till en klass samt gjort en modul.
+2. Kunde nog spenderat min tid bättre då jag ofta fastnade med annat.
+3. Jag måste lära mig att inte bara göra saker på mitt sätt då det ofta blir stökigt. Kommer nog med tiden.
+
+## 03-maj-18:
+1. Lagt till rackup configen samt gemfile. Har även gjort sessions med loginen och att man kan logga in och ut osv.
+2. Kan slipa på att göra allt med nödlösningar och inte på ett bättre sätt.
+3. Ska inte vara nöjd med "funktion" utan försöka göra det bra och prydligt också.
+
+## 10-maj-18:
+Klar! 
+
+
 
